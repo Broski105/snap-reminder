@@ -1,7 +1,14 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
+
 /// Values injected at build time with `--dart-define-from-file=.env`.
 /// Nothing secret is written in the source code.
 class Env {
-  static const firebaseApiKey = String.fromEnvironment('FIREBASE_API_KEY');
+  static const firebaseApiKeyAndroid =
+      String.fromEnvironment('FIREBASE_API_KEY_ANDROID');
+  static const firebaseApiKeyWeb = String.fromEnvironment('FIREBASE_API_KEY_WEB');
+
+  /// Each platform uses its own key, restricted to that platform in Google Cloud.
+  static String get firebaseApiKey => kIsWeb ? firebaseApiKeyWeb : firebaseApiKeyAndroid;
   static const firebaseProjectId = String.fromEnvironment('FIREBASE_PROJECT_ID');
   static const firebaseSenderId =
       String.fromEnvironment('FIREBASE_MESSAGING_SENDER_ID');

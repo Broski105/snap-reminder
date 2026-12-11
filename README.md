@@ -41,7 +41,7 @@ Camera-first memo app: snap a photo, speak or type a note, and get reminded at t
 3. **Firestore Database** → create it, then paste the rules from `firebase/firestore.rules`.
 4. Project settings → add an **Android app** (`com.broski105.snapreminder`) with the SHA-1 of your signing key, and a **Web app**.
 5. Put the values in `.env` locally, and as **repository secrets** for the build (Settings → Secrets and variables → Actions):
-   `FIREBASE_API_KEY`, `FIREBASE_PROJECT_ID`, `FIREBASE_MESSAGING_SENDER_ID`, `FIREBASE_AUTH_DOMAIN`, `FIREBASE_APP_ID_ANDROID`, `FIREBASE_APP_ID_WEB`, `GOOGLE_WEB_CLIENT_ID`.
+   `FIREBASE_API_KEY_ANDROID`, `FIREBASE_API_KEY_WEB`, `FIREBASE_PROJECT_ID`, `FIREBASE_MESSAGING_SENDER_ID`, `FIREBASE_AUTH_DOMAIN`, `FIREBASE_APP_ID_ANDROID`, `FIREBASE_APP_ID_WEB`, `GOOGLE_WEB_CLIENT_ID`.
 6. Authentication → Settings → Authorized domains → add `broski105.github.io`.
 
 Photos are shrunk to a small JPEG and stored inside the memo in Firestore, so no paid Storage bucket is needed.
