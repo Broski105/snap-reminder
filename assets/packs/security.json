@@ -1,0 +1,64 @@
+{
+ "id": "security",
+ "fr": "Sécurité numérique",
+ "en": "Digital security",
+ "version": 1,
+ "entries": [
+  {
+   "fr": "Un hachage ne se « déchiffre » pas : on ne retrouve un mot de passe haché qu'en devinant.",
+   "en": "A hash can't be \"decrypted\": a hashed password is only recovered by guessing."
+  },
+  {
+   "fr": "Le sel (salt) rend deux mots de passe identiques différents une fois hachés, ce qui casse les tables précalculées.",
+   "en": "A salt makes two identical passwords hash differently, which defeats precomputed tables."
+  },
+  {
+   "fr": "Le principe du moindre privilège : chaque compte n'a que les droits dont il a besoin, pas plus.",
+   "en": "Least privilege: every account gets only the rights it needs, nothing more."
+  },
+  {
+   "fr": "En forensique, on travaille sur une copie de l'image disque, jamais sur l'original, et on note son empreinte (hash).",
+   "en": "In forensics, you work on a copy of the disk image, never the original, and record its hash."
+  },
+  {
+   "fr": "La chaîne de traçabilité (chain of custody) documente qui a manipulé une preuve, quand et pourquoi.",
+   "en": "Chain of custody records who handled a piece of evidence, when and why."
+  },
+  {
+   "fr": "Ordre de volatilité : collecte d'abord la mémoire vive, puis le réseau, puis le disque.",
+   "en": "Order of volatility: collect RAM first, then network state, then the disk."
+  },
+  {
+   "fr": "Le phishing vise les humains, pas les machines : vérifie l'adresse réelle d'un lien avant de cliquer.",
+   "en": "Phishing targets people, not machines: check a link's real address before clicking."
+  },
+  {
+   "fr": "La double authentification (2FA) bloque la plupart des prises de compte, même avec un mot de passe volé.",
+   "en": "Two-factor authentication stops most account takeovers, even with a stolen password."
+  },
+  {
+   "fr": "Une injection SQL se prévient avec des requêtes paramétrées, pas en filtrant des caractères.",
+   "en": "SQL injection is prevented with parameterised queries, not by filtering characters."
+  },
+  {
+   "fr": "Le modèle MITRE ATT&CK classe les techniques des attaquants par tactique : accès initial, persistance, exfiltration…",
+   "en": "MITRE ATT&CK sorts attacker techniques by tactic: initial access, persistence, exfiltration…"
+  },
+  {
+   "fr": "TCP établit une connexion en trois temps : SYN, SYN-ACK, ACK.",
+   "en": "TCP opens a connection with a three-way handshake: SYN, SYN-ACK, ACK."
+  },
+  {
+   "fr": "Les horodatages MAC (modification, accès, création) aident à reconstituer la chronologie d'un incident.",
+   "en": "MAC timestamps (modified, accessed, created) help rebuild the timeline of an incident."
+  },
+  {
+   "fr": "Une sauvegarde non testée n'est qu'un espoir : vérifie que tu sais restaurer.",
+   "en": "An untested backup is only a hope: check that you can restore it."
+  },
+  {
+   "fr": "Défense en profondeur : plusieurs couches de protection, pour qu'une seule faille ne suffise pas.",
+   "en": "Defence in depth: several layers of protection, so one flaw is not enough."
+  }
+ ]
+}

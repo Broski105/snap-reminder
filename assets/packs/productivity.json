@@ -1,0 +1,56 @@
+{
+ "id": "productivity",
+ "fr": "Productivité",
+ "en": "Productivity",
+ "version": 1,
+ "entries": [
+  {
+   "fr": "Règle des deux minutes : si une tâche prend moins de deux minutes, fais-la tout de suite.",
+   "en": "Two-minute rule: if a task takes less than two minutes, do it now."
+  },
+  {
+   "fr": "Commence la journée par la tâche la plus difficile ; le reste paraîtra plus léger.",
+   "en": "Start the day with the hardest task; the rest will feel lighter."
+  },
+  {
+   "fr": "Travaille 25 minutes sans interruption, puis fais 5 minutes de pause (méthode Pomodoro).",
+   "en": "Work 25 minutes without interruption, then take a 5-minute break (Pomodoro)."
+  },
+  {
+   "fr": "Coupe les notifications pendant les tâches qui demandent de la concentration.",
+   "en": "Turn notifications off during work that needs focus."
+  },
+  {
+   "fr": "Écris ta liste de demain avant de finir aujourd'hui.",
+   "en": "Write tomorrow's list before you finish today."
+  },
+  {
+   "fr": "Une tâche floue ne se fait pas : découpe-la en une première action concrète.",
+   "en": "A vague task never gets done: break it into one concrete first action."
+  },
+  {
+   "fr": "Regroupe les petites tâches semblables (mails, appels) dans un même créneau.",
+   "en": "Batch similar small tasks (emails, calls) into one slot."
+  },
+  {
+   "fr": "Dire non à une chose, c'est dire oui à ce qui compte davantage.",
+   "en": "Saying no to one thing is saying yes to what matters more."
+  },
+  {
+   "fr": "Garde un seul endroit pour noter tes idées et tes tâches, pas cinq.",
+   "en": "Keep one place for your ideas and tasks, not five."
+  },
+  {
+   "fr": "Fixe une heure de fin : le travail s'étale sinon sur tout le temps disponible.",
+   "en": "Set an end time: otherwise work expands to fill the time available."
+  },
+  {
+   "fr": "Range ton espace de travail en fin de journée : demain commencera plus vite.",
+   "en": "Tidy your workspace at the end of the day: tomorrow will start faster."
+  },
+  {
+   "fr": "Révise un cours le jour même, puis le lendemain, puis une semaine après : la mémoire tient mieux.",
+   "en": "Review a lesson the same day, the next day and a week later: memory holds better."
+  }
+ ]
+}

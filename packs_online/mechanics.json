@@ -1,0 +1,24 @@
+{
+ "id": "mechanics",
+ "fr": "Mécanique",
+ "en": "Mechanics",
+ "version": 1,
+ "entries": [
+  {
+   "fr": "Vérifie la pression des pneus à froid, une fois par mois.",
+   "en": "Check tyre pressure when cold, once a month."
+  },
+  {
+   "fr": "Serre les écrous de roue en étoile, jamais un par un dans l'ordre.",
+   "en": "Tighten wheel nuts in a star pattern, never one after another around the circle."
+  },
+  {
+   "fr": "Une huile moteur trop vieille protège mal : respecte l'intervalle de vidange du constructeur.",
+   "en": "Old engine oil protects poorly: follow the maker's oil-change interval."
+  },
+  {
+   "fr": "Un bruit qui change avec la vitesse vient souvent des roues ; avec le régime moteur, du moteur.",
+   "en": "A noise that changes with speed often comes from the wheels; with engine revs, from the engine."
+  }
+ ]
+}

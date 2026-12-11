@@ -1,0 +1,24 @@
+{
+ "id": "cooking",
+ "fr": "Cuisine",
+ "en": "Cooking",
+ "version": 1,
+ "entries": [
+  {
+   "fr": "Sale l'eau des pâtes une fois qu'elle bout, et goûte-la : elle doit être assaisonnée.",
+   "en": "Salt pasta water once it boils, and taste it: it should be seasoned."
+  },
+  {
+   "fr": "Laisse reposer une viande quelques minutes après cuisson : les jus se répartissent.",
+   "en": "Let meat rest a few minutes after cooking so the juices settle."
+  },
+  {
+   "fr": "Un couteau bien aiguisé est plus sûr qu'un couteau émoussé : il glisse moins.",
+   "en": "A sharp knife is safer than a dull one: it slips less."
+  },
+  {
+   "fr": "Ne mets pas trop d'aliments dans la poêle : ils bouillent au lieu de dorer.",
+   "en": "Don't crowd the pan: food steams instead of browning."
+  }
+ ]
+}

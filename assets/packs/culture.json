@@ -1,0 +1,56 @@
+{
+ "id": "culture",
+ "fr": "Culture générale",
+ "en": "General knowledge",
+ "version": 1,
+ "entries": [
+  {
+   "fr": "La tour Eiffel a été inaugurée en 1889, pour l'Exposition universelle de Paris.",
+   "en": "The Eiffel Tower opened in 1889 for the Paris World's Fair."
+  },
+  {
+   "fr": "Le Sahara est le plus grand désert chaud du monde.",
+   "en": "The Sahara is the largest hot desert in the world."
+  },
+  {
+   "fr": "L'océan Pacifique couvre environ un tiers de la surface de la Terre.",
+   "en": "The Pacific Ocean covers about a third of Earth's surface."
+  },
+  {
+   "fr": "Le mot « robot » vient du tchèque robota (corvée), popularisé par Karel Čapek en 1920.",
+   "en": "The word \"robot\" comes from Czech robota (forced labour), popularised by Karel Čapek in 1920."
+  },
+  {
+   "fr": "L'imprimerie à caractères mobiles de Gutenberg date du milieu du XVe siècle.",
+   "en": "Gutenberg's movable-type printing press dates from the mid-15th century."
+  },
+  {
+   "fr": "Le français est l'une des langues officielles de l'ONU, avec l'anglais, l'arabe, le chinois, l'espagnol et le russe.",
+   "en": "French is one of the UN's official languages, with English, Arabic, Chinese, Spanish and Russian."
+  },
+  {
+   "fr": "Le Nil et l'Amazone se disputent le titre de plus long fleuve du monde selon les mesures.",
+   "en": "The Nile and the Amazon compete for the title of longest river, depending on how they are measured."
+  },
+  {
+   "fr": "Les Jeux olympiques modernes ont commencé à Athènes en 1896.",
+   "en": "The modern Olympic Games began in Athens in 1896."
+  },
+  {
+   "fr": "La Déclaration universelle des droits de l'homme a été adoptée par l'ONU en 1948.",
+   "en": "The Universal Declaration of Human Rights was adopted by the UN in 1948."
+  },
+  {
+   "fr": "Le mont Everest culmine à environ 8 849 mètres.",
+   "en": "Mount Everest rises to about 8,849 metres."
+  },
+  {
+   "fr": "L'Afrique compte 54 pays reconnus par l'ONU.",
+   "en": "Africa has 54 countries recognised by the UN."
+  },
+  {
+   "fr": "Le premier pas sur la Lune date du 20 juillet 1969.",
+   "en": "The first step on the Moon was taken on 20 July 1969."
+  }
+ ]
+}

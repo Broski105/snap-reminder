@@ -1,0 +1,56 @@
+{
+ "id": "science",
+ "fr": "Sciences",
+ "en": "Science",
+ "version": 1,
+ "entries": [
+  {
+   "fr": "La lumière du Soleil met environ 8 minutes et 20 secondes pour arriver jusqu'à nous.",
+   "en": "Sunlight takes about 8 minutes 20 seconds to reach us."
+  },
+  {
+   "fr": "Un adulte possède 206 os.",
+   "en": "An adult human has 206 bones."
+  },
+  {
+   "fr": "Le son se déplace à environ 343 m/s dans l'air à 20 °C.",
+   "en": "Sound travels at about 343 m/s in air at 20 °C."
+  },
+  {
+   "fr": "Le zéro absolu vaut −273,15 °C.",
+   "en": "Absolute zero is −273.15 °C."
+  },
+  {
+   "fr": "Le diamant et le graphite sont tous deux faits uniquement de carbone.",
+   "en": "Diamond and graphite are both made only of carbon."
+  },
+  {
+   "fr": "L'oxygène libéré par la photosynthèse provient de l'eau, pas du CO₂.",
+   "en": "The oxygen released by photosynthesis comes from water, not CO₂."
+  },
+  {
+   "fr": "Les pieuvres ont trois cœurs.",
+   "en": "Octopuses have three hearts."
+  },
+  {
+   "fr": "L'eau bout à une température plus basse en altitude, car la pression y est plus faible.",
+   "en": "Water boils at a lower temperature at altitude, because the pressure is lower."
+  },
+  {
+   "fr": "La Lune s'éloigne de la Terre d'environ 3,8 cm par an.",
+   "en": "The Moon moves away from Earth by about 3.8 cm a year."
+  },
+  {
+   "fr": "Vénus tourne sur elle-même dans le sens inverse de la plupart des planètes.",
+   "en": "Venus spins in the opposite direction to most planets."
+  },
+  {
+   "fr": "L'ADN humain compte environ 3 milliards de paires de bases.",
+   "en": "Human DNA has about 3 billion base pairs."
+  },
+  {
+   "fr": "Un éclair peut chauffer l'air à environ 30 000 °C, plusieurs fois la température de la surface du Soleil.",
+   "en": "Lightning can heat the air to about 30,000 °C, several times hotter than the Sun's surface."
+  }
+ ]
+}

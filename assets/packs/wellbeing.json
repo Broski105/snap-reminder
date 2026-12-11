@@ -1,0 +1,56 @@
+{
+ "id": "wellbeing",
+ "fr": "Bien-être",
+ "en": "Well-being",
+ "version": 1,
+ "entries": [
+  {
+   "fr": "Bois un verre d'eau maintenant.",
+   "en": "Drink a glass of water now."
+  },
+  {
+   "fr": "Règle 20-20-20 : toutes les 20 minutes d'écran, regarde à 6 mètres pendant 20 secondes.",
+   "en": "20-20-20 rule: every 20 minutes of screen time, look 6 metres away for 20 seconds."
+  },
+  {
+   "fr": "Lève-toi et marche quelques minutes après une heure assis.",
+   "en": "Stand up and walk for a few minutes after an hour of sitting."
+  },
+  {
+   "fr": "Se coucher à heure régulière aide plus que dormir longtemps le week-end.",
+   "en": "Going to bed at a regular time helps more than sleeping in at the weekend."
+  },
+  {
+   "fr": "Inspire en comptant jusqu'à 4, expire jusqu'à 6 : répète cinq fois pour te calmer.",
+   "en": "Breathe in for 4, out for 6: repeat five times to calm down."
+  },
+  {
+   "fr": "Pose ton téléphone pendant les repas.",
+   "en": "Put your phone down during meals."
+  },
+  {
+   "fr": "Envoie un message à quelqu'un que tu n'as pas contacté depuis longtemps.",
+   "en": "Message someone you haven't contacted in a while."
+  },
+  {
+   "fr": "Dix minutes de lumière du jour le matin aident à mieux dormir le soir.",
+   "en": "Ten minutes of daylight in the morning helps you sleep better at night."
+  },
+  {
+   "fr": "Note trois choses qui se sont bien passées aujourd'hui.",
+   "en": "Write down three things that went well today."
+  },
+  {
+   "fr": "Une pause sans écran repose mieux qu'une pause sur les réseaux sociaux.",
+   "en": "A break without a screen rests you more than one on social media."
+  },
+  {
+   "fr": "Étire ton dos et tes épaules pendant une minute.",
+   "en": "Stretch your back and shoulders for one minute."
+  },
+  {
+   "fr": "Demander de l'aide est une compétence, pas une faiblesse.",
+   "en": "Asking for help is a skill, not a weakness."
+  }
+ ]
+}

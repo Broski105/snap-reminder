@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "id": "cooking",
+   "fr": "Cuisine",
+   "en": "Cooking"
+  },
+  {
+   "id": "mechanics",
+   "fr": "Mécanique",
+   "en": "Mechanics"
+  }
+ ]
+}

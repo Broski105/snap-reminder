@@ -1,0 +1,40 @@
+name: snap_reminder
+description: "Camera-first memo app: snap, speak or type a note and get reminded at the right time."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  provider: ^6.1.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  camera: ^0.11.0+2
+  image: ^4.2.0
+  speech_to_text: ^7.0.0
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.9.4
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  google_sign_in: ^6.2.1
+  http: ^1.2.2
+  home_widget: ^0.7.0
+  web: ^1.0.0
+  uuid: ^4.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/packs/
