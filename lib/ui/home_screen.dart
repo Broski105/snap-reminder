@@ -24,6 +24,8 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
   CameraController? _camera;
+  List<CameraDescription> _cameras = [];
+  int _cameraIndex = 0;
   bool _cameraFailed = false;
   bool _shooting = false;
   int _celebrate = 0;
@@ -61,11 +63,13 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
 
   Future<void> _startCamera() async {
     try {
-      final cams = await availableCameras();
-      if (cams.isEmpty) throw Exception('no camera');
-      final back = cams.firstWhere((c) => c.lensDirection == CameraLensDirection.back,
-          orElse: () => cams.first);
-      final c = CameraController(back, ResolutionPreset.medium, enableAudio: false);
+      if (_cameras.isEmpty) {
+        _cameras = await availableCameras();
+        if (_cameras.isEmpty) throw Exception('no camera');
+        final back = _cameras.indexWhere((c) => c.lensDirection == CameraLensDirection.back);
+        _cameraIndex = back >= 0 ? back : 0;
+      }
+      final c = CameraController(_cameras[_cameraIndex], ResolutionPreset.medium, enableAudio: false);
       await c.initialize();
       if (!mounted) {
         await c.dispose();
@@ -78,6 +82,18 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
     } catch (_) {
       if (mounted) setState(() => _cameraFailed = true);
     }
+  }
+
+  /// Switches between the back and front cameras.
+  Future<void> _flip() async {
+    if (_cameras.length < 2) return;
+    final old = _camera;
+    setState(() {
+      _camera = null;
+      _cameraIndex = (_cameraIndex + 1) % _cameras.length;
+    });
+    await old?.dispose();
+    await _startCamera();
   }
 
   Future<void> _shoot() async {
@@ -184,6 +200,21 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
                               ),
                             ),
                           ),
+                          if (_cameras.length > 1)
+                            Positioned(
+                              right: 20,
+                              bottom: 20,
+                              child: IconButton.filled(
+                                tooltip: 'Flip camera',
+                                style: IconButton.styleFrom(
+                                  backgroundColor: Colors.black54,
+                                  foregroundColor: Colors.white,
+                                  minimumSize: const Size(44, 44),
+                                ),
+                                icon: const Icon(Icons.flip_camera_ios_outlined),
+                                onPressed: _flip,
+                              ),
+                            ),
                         ]),
                       ),
                     ),

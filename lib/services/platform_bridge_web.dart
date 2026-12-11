@@ -22,9 +22,11 @@ class PlatformBridge {
       web.BlobPropertyBag(type: 'text/calendar'),
     );
     final url = web.URL.createObjectURL(blob);
+    // No "download" attribute: Safari then opens the event in its
+    // "Add to Calendar" sheet instead of saving a file.
     final a = web.document.createElement('a') as web.HTMLAnchorElement
       ..href = url
-      ..download = 'snap-reminder.ics';
+      ..target = '_blank';
     web.document.body?.append(a);
     a.click();
     a.remove();

@@ -204,7 +204,9 @@ class _ComposeSheetState extends State<ComposeSheet> {
       if (create != false) return;
     }
     await app.save(memo);
-    if (PlatformBridge.isWeb && mounted) {
+    // Only iPhone web users need the Calendar: Android schedules its own
+    // notifications, so nothing is ever downloaded there.
+    if (PlatformBridge.isWeb && PlatformBridge.isIos && mounted) {
       await _offerCalendar(memo);
     }
     if (mounted) Navigator.of(context).pop(true);
